@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Pattern Matching</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .container{
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        h2,h3{
+            color: green;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Pattern Matching Algorithm</h1>
+
+    <form method="POST">
+
+        <input type="text"
+               name="text"
+               placeholder="Enter Text"
+               required>
+
+        <input type="text"
+               name="pattern"
+               placeholder="Enter Pattern"
+               required>
+
+        <button type="submit">
+            Search
+        </button>
+
+    </form>
+
+    <h2>{{ result }}</h2>
+
+    <h3>{{ execution_time }}</h3>
+
+</div>
+
+</body>
+</html>
